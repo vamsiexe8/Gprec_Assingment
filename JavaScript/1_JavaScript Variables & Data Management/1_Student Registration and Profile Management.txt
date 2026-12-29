@@ -1,0 +1,50 @@
+Scenario:
+
+A college is developing a student registration system to maintain the details of newly admitted students. The administration needs to store student information and display it in a structured format.
+
+Problem Statement:
+
+Develop a JavaScript program that stores and displays a student's registration details.
+
+Use the following information:
+- Student Name: Rahul
+- Student ID: 1025
+- Age: 20
+- Department: Computer Science
+- College Name: GPREC
+- Admission Fee: ₹45,000
+- Hostel Required: Yes
+
+Requirements:
+1. Declare variables using var, let and const.
+2. Store student information using appropriate data types.
+3. Display all student details.
+4. Use typeof to identify the data types of the stored values.
+5. Update the student's age using a variable declared with let and display the updated value.
+
+// sample output
+
+/* ========== STUDENT REGISTRATION SYSTEM ==========
+
+Student Name: Rahul
+Student ID: 1025
+Age: 20
+Department: Computer Science
+College Name: GPREC
+Admission Fee: ₹45000
+Hostel Required: true
+
+========== DATA TYPE INFORMATION ==========
+
+Student Name: string
+Student ID: number
+Age: number
+Department: string
+Admission Fee: number
+Hostel Required: boolean
+
+========== UPDATED STUDENT DETAILS ==========
+
+Updated Age: 21
+
+Registration Completed Successfully!*/

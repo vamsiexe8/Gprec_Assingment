@@ -1,0 +1,57 @@
+Scenario:
+
+A company wants to automate its employee salary management process. Every month, the HR department calculates employee earnings and deductions to generate the final salary statement.
+
+Problem Statement:
+
+Develop a JavaScript program that stores employee details and calculates the monthly take-home salary.
+
+Use the following employee information:
+Details	Amount
+Employee Name	Kiran
+Employee ID	102
+Basic Salary	₹30,000
+HRA	₹6,000
+Travel Allowance	₹2,000
+PF Deduction	₹1,800
+Professional Tax	₹200
+Requirements:
+1. Declare employee details using appropriate variables.
+2. Use const for values that should not be reassigned.
+3. Use let for values that need to be updated during calculations.
+4. Calculate total earnings.
+5. Calculate total deductions.
+6. Calculate the final take-home salary.
+7. Display the employee salary statement.
+Formula:
+- Total Earnings = Basic Salary + HRA + Travel Allowance
+- Total Deductions = PF + Professional Tax
+- Take-Home Salary = Total Earnings − Total Deductions
+/* Sample Output:
+========== EMPLOYEE PAYROLL SYSTEM ==========
+
+Employee Name: Kiran
+Employee ID: 102
+
+========== EARNINGS ==========
+
+Basic Salary: ₹30000
+HRA: ₹6000
+Travel Allowance: ₹2000
+
+Total Earnings: ₹38000
+
+========== DEDUCTIONS ==========
+
+PF Deduction: ₹1800
+Professional Tax: ₹200
+
+Total Deductions: ₹2000
+
+========== FINAL SALARY ==========
+
+Take-Home Salary: ₹36000
+
+Salary Calculation Completed Successfully!
+
+*/

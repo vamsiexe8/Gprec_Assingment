@@ -1,0 +1,61 @@
+Scenario:
+
+An online examination platform receives student marks from different sources. Sometimes, marks are received as text values instead of numeric values. This creates problems when calculating examination results.
+
+The development team needs a program that identifies the data types and converts the values before performing calculations.
+
+Problem Statement:
+
+Develop a JavaScript program that processes student examination marks and generates a performance report.
+
+Use the following information:
+- Student Name: Anjali
+- Mathematics Marks: "85"
+- Physics Marks: "90"
+- Chemistry Marks: "78"
+Requirements:
+1. Store the student's details using appropriate variables.
+2. Identify the original data types of the three subject marks using typeof.
+3. Convert the subject marks from strings into numbers using Number().
+4. Calculate total marks.
+5. Calculate average marks.
+6. Calculate the percentage assuming each subject carries 100 marks.
+7. Convert the final total marks into a string using String().
+8. Display the original and converted data types.
+Sample Output:
+========== ONLINE EXAMINATION PROCESSOR ==========
+
+Student Name: Anjali
+
+========== ORIGINAL MARKS ==========
+
+Mathematics: 85
+Physics: 90
+Chemistry: 78
+
+========== ORIGINAL DATA TYPES ==========
+
+Mathematics: string
+Physics: string
+Chemistry: string
+
+========== AFTER TYPE CONVERSION ==========
+
+Mathematics: 85
+Physics: 90
+Chemistry: 78
+
+Converted Data Type: number
+
+========== PERFORMANCE REPORT ==========
+
+Total Marks: 253 / 300
+Average Marks: 84.33
+Percentage: 84.33%
+
+========== FINAL DATA TYPE ==========
+
+Total Marks as String: "253"
+Final Data Type: string
+
+Examination Report Generated Successfully!
