@@ -1,0 +1,48 @@
+Scenario:
+
+A retail store wants to automate its billing process. Customers purchase multiple products, and the billing system must calculate individual product costs, total bill amount, discount and final payable amount.
+
+The store wants to use separate functions for each calculation to make the program reusable.
+
+Problem Statement:
+
+Develop a JavaScript program that generates a customer's shopping bill using multiple functions.
+
+Use the following purchase details:
+Product	Quantity	Unit Price
+Laptop	1	₹50,000
+Mouse	2	₹500
+Keyboard	1	₹1,000
+Discount: 10% on the total bill.
+
+Requirements:
+1. Create a function calculateProductPrice() that accepts quantity and unit price and returns the product amount.
+2. Create a function calculateTotalBill() that accepts the product amounts and returns the total.
+3. Create a function calculateDiscount() that calculates the 10% discount.
+4. Create a function calculateFinalAmount() that subtracts the discount from the total bill.
+5. Call the functions and display the complete shopping bill.
+Technical Requirements:
+- Multiple function declarations.
+- Parameters and arguments.
+- Return statements.
+- Arithmetic operators.
+- Calling functions and using returned values.
+Sample Output:
+========== RETAIL STORE BILLING SYSTEM ==========
+
+Product          Quantity    Unit Price    Amount
+
+Laptop              1         ₹50000       ₹50000
+Mouse               2         ₹500          ₹1000
+Keyboard            1         ₹1000         ₹1000
+
+========== BILL SUMMARY ==========
+
+Total Bill: ₹52000
+
+Discount: 10%
+Discount Amount: ₹5200
+
+Final Payable Amount: ₹46800
+
+Thank You for Shopping!

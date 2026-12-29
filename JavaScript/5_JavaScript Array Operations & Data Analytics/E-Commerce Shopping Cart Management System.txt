@@ -1,0 +1,84 @@
+Scenario:
+
+An e-commerce company wants to develop a shopping cart management system. Customers should be able to add new products, remove unwanted products, replace existing products and search for products in their shopping cart.
+
+Problem Statement:
+
+Develop a JavaScript program to manage shopping cart products using array methods.
+
+Start with the following product list:
+let cart = [
+    "Laptop",
+    "Mouse",
+    "Keyboard",
+    "Monitor",
+    "Headphones"
+];
+
+
+Requirements:
+1. Display all products in the original shopping cart.
+2. Add "Webcam" at the end using push().
+3. Add "Mobile" at the beginning using unshift().
+4. Remove the last product using pop().
+5. Remove the first product using shift().
+6. Replace "Keyboard" with "Mechanical Keyboard" using splice().
+7. Extract the first three products using slice().
+8. Check whether "Monitor" exists using includes().
+9. Find the position of "Headphones" using indexOf().
+10. Display the final shopping cart.
+Technical Requirements:
+- Array indexing and length.
+- push() and unshift().
+- pop() and shift().
+- splice() and slice().
+- includes() and indexOf().
+Sample Output:
+========== SHOPPING CART MANAGEMENT ==========
+
+Original Cart:
+
+["Laptop", "Mouse", "Keyboard", "Monitor", "Headphones"]
+
+========== ADD PRODUCTS ==========
+
+After Adding Webcam:
+
+["Laptop", "Mouse", "Keyboard", "Monitor", "Headphones", "Webcam"]
+
+After Adding Mobile:
+
+["Mobile", "Laptop", "Mouse", "Keyboard", "Monitor", "Headphones", "Webcam"]
+
+========== REMOVE PRODUCTS ==========
+
+After Removing Last Product:
+
+["Mobile", "Laptop", "Mouse", "Keyboard", "Monitor", "Headphones"]
+
+After Removing First Product:
+
+["Laptop", "Mouse", "Keyboard", "Monitor", "Headphones"]
+
+========== UPDATE PRODUCTS ==========
+
+After Replacing Keyboard:
+
+["Laptop", "Mouse", "Mechanical Keyboard", "Monitor", "Headphones"]
+
+========== EXTRACT PRODUCTS ==========
+
+First Three Products:
+
+["Laptop", "Mouse", "Mechanical Keyboard"]
+
+========== PRODUCT SEARCH ==========
+
+Is Monitor Available? true
+Headphones Index: 4
+
+========== FINAL SHOPPING CART ==========
+
+["Laptop", "Mouse", "Mechanical Keyboard", "Monitor", "Headphones"]
+
+Shopping Cart Updated Successfully!

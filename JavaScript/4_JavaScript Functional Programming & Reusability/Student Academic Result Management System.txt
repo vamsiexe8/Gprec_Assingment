@@ -1,0 +1,44 @@
+Scenario:
+
+A college wants to automate its student examination result calculations. Currently, teachers calculate total marks and averages manually, which takes time and may lead to calculation errors.
+
+The college wants a simple program that performs these calculations using reusable functions.
+
+Problem Statement:
+
+Develop a JavaScript program that calculates a student's examination results using separate functions.
+
+Use the following student information:
+- Student Name: Rahul
+- Mathematics: 85
+- Physics: 90
+- Chemistry: 80
+Requirements:
+1. Create a function named displayStudentDetails() to display the student's information.
+2. Create a function named calculateTotal() that accepts three subject marks and returns their total.
+3. Create a function named calculateAverage() that accepts the total marks and returns the average.
+4. Create a function named displayResult() to display the final examination report.
+5. Call the functions with the appropriate arguments.
+Technical Requirements:
+- Function declaration.
+- Function calling.
+- Parameters and arguments.
+- Return statement.
+- Reusable functions.
+Sample Output:
+========== STUDENT RESULT MANAGEMENT ==========
+
+Student Name: Rahul
+
+========== SUBJECT MARKS ==========
+
+Mathematics: 85
+Physics: 90
+Chemistry: 80
+
+========== RESULT SUMMARY ==========
+
+Total Marks: 255 / 300
+Average Marks: 85
+
+Result Generated Successfully!

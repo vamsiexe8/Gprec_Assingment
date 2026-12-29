@@ -1,0 +1,54 @@
+Scenario:
+
+A company wants to maintain an employee directory containing the names of its employees. The HR department needs a simple system to view employee details, update employee names and search for specific employees.
+
+Problem Statement:
+
+Develop a JavaScript program to manage an employee directory using arrays.
+
+Use the following employee information:
+let employees = ["Rahul", "Priya", "Arjun", "Sneha", "Kiran"];
+
+
+Requirements:
+1. Create an array containing five employee names.
+2. Display all employee names.
+3. Display the first and last employee using array indexing.
+4. Display the total number of employees using the length property.
+5. Update the third employee's name from "Arjun" to "Vijay".
+6. Check whether "Priya" exists using includes().
+7. Find the index of "Sneha" using indexOf().
+8. Display the updated employee directory.
+Technical Requirements:
+- Array creation.
+- Array indexing.
+- length property.
+- Updating array elements.
+- includes().
+- indexOf().
+Sample Output:
+========== EMPLOYEE DIRECTORY MANAGEMENT ==========
+
+Original Employee List:
+
+["Rahul", "Priya", "Arjun", "Sneha", "Kiran"]
+
+First Employee: Rahul
+Last Employee: Kiran
+
+Total Employees: 5
+
+========== UPDATE EMPLOYEE DETAILS ==========
+
+Updated Third Employee: Vijay
+
+Updated Employee List:
+
+["Rahul", "Priya", "Vijay", "Sneha", "Kiran"]
+
+========== EMPLOYEE SEARCH ==========
+
+Is Priya Available? true
+Sneha Index: 3
+
+Employee Directory Updated Successfully!
