@@ -1,0 +1,61 @@
+Scenario:
+
+A university receives thousands of applications every year. The admission department wants to automate the initial eligibility verification process based on students' academic marks and entrance examination scores.
+
+Problem Statement:
+
+Develop a JavaScript program that checks whether a student satisfies the university's admission requirements.
+
+Use the following student information:
+- Student Name: Anjali
+- Mathematics Marks: 75
+- Physics Marks: 68
+- Chemistry Marks: 72
+- Entrance Examination Score: 80
+Admission Criteria:
+Requirement	Minimum Marks
+Mathematics	60
+Physics	60
+Chemistry	60
+Entrance Examination	70
+A student is eligible only when all four requirements are satisfied.
+
+Requirements:
+1. Store student information and marks using variables.
+2. Calculate the average of the three subject marks.
+3. Check each subject's eligibility.
+4. Check the entrance examination score.
+5. Use logical operators to combine the eligibility conditions.
+6. Display the student's admission status.
+7. Display individual subject eligibility results.
+Technical Requirements:
+- Arithmetic operators.
+- Comparison operators.
+- Logical AND (&&) and OR (||) operators.
+- if-else statements.
+Sample Output:
+========== UNIVERSITY ADMISSION SYSTEM ==========
+
+Student Name: Anjali
+
+========== ACADEMIC DETAILS ==========
+
+Mathematics: 75
+Physics: 68
+Chemistry: 72
+Entrance Examination: 80
+
+Average Academic Marks: 71.67
+
+========== ELIGIBILITY VERIFICATION ==========
+
+Mathematics: PASSED
+Physics: PASSED
+Chemistry: PASSED
+Entrance Examination: PASSED
+
+========== FINAL ADMISSION STATUS ==========
+
+Status: ELIGIBLE
+
+Congratulations! You are eligible for admission.

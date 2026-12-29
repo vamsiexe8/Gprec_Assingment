@@ -1,0 +1,57 @@
+Scenario:
+
+A company wants to automate its employee attendance and salary calculation process. The HR department needs to track employee attendance over a 30-day period and calculate the salary based on the number of days worked.
+
+Problem Statement:
+
+Develop a JavaScript program that processes an employee's attendance for 30 days.
+
+Use the following information:
+- Employee Name: Kiran
+- Total Working Days: 30
+- Daily Salary: ₹800
+- Absent Days: 4
+- Absent Days: 5, 12, 19 and 26
+Requirements:
+1. Use a loop to process all 30 days.
+2. Use a conditional statement to identify absent days.
+3. Display whether the employee was present or absent each day.
+4. Maintain separate counters for present and absent days.
+5. Calculate the total salary based on the number of present days.
+6. Display the final attendance and salary report.
+Technical Requirements:
+- for loop.
+- if-else statements.
+- Loop counters.
+- Arithmetic operators.
+- Accumulator variables.
+Sample Output:
+========== MONTHLY ATTENDANCE REPORT ==========
+
+Employee Name: Kiran
+
+Day 1: Present
+Day 2: Present
+Day 3: Present
+Day 4: Present
+Day 5: Absent
+Day 6: Present
+...
+Day 12: Absent
+...
+Day 19: Absent
+...
+Day 26: Absent
+...
+Day 30: Present
+
+========== ATTENDANCE SUMMARY ==========
+
+Total Working Days: 30
+Present Days: 26
+Absent Days: 4
+
+Daily Salary: ₹800
+Total Salary: ₹20800
+
+Attendance Processing Completed!

@@ -1,0 +1,46 @@
+Scenario:
+
+An electricity department wants to monitor the daily electricity consumption of households. Instead of calculating each day's consumption manually, the department wants a program that processes the readings for an entire week.
+
+Problem Statement:
+
+Develop a JavaScript program that displays the electricity consumption for seven days and calculates the total weekly consumption.
+
+Use the following daily readings:
+Day	Electricity Units
+Day 1	12
+Day 2	15
+Day 3	10
+Day 4	18
+Day 5	14
+Day 6	20
+Day 7	16
+Requirements:
+1. Store the daily electricity readings in separate variables.
+2. Use a loop to process the seven daily readings.
+3. Display each day's consumption.
+4. Calculate the total electricity consumption.
+5. Calculate the average daily consumption.
+6. Display the final weekly report.
+Technical Requirements:
+- for loop.
+- Loop counter.
+- Arithmetic operators.
+- Accumulator variable.
+Sample Output:
+========== WEEKLY ELECTRICITY REPORT ==========
+
+Day 1: 12 Units
+Day 2: 15 Units
+Day 3: 10 Units
+Day 4: 18 Units
+Day 5: 14 Units
+Day 6: 20 Units
+Day 7: 16 Units
+
+========== CONSUMPTION SUMMARY ==========
+
+Total Weekly Consumption: 105 Units
+Average Daily Consumption: 15 Units
+
+Weekly Report Generated Successfully!

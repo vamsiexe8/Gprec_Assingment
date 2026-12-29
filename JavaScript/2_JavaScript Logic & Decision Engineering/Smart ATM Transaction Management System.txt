@@ -1,0 +1,45 @@
+Scenario:
+
+A bank wants to develop a basic ATM transaction system. When a customer requests a cash withdrawal, the system must verify the withdrawal amount and available account balance before processing the transaction.
+
+Problem Statement:
+
+Develop a JavaScript program that simulates an ATM cash withdrawal process.
+
+Use the following information:
+- Customer Name: Rahul
+- Account Balance: ₹25,000
+- Withdrawal Amount: ₹8,000
+- Minimum Withdrawal Amount: ₹100
+Requirements:
+1. Store customer details, account balance and withdrawal amount using variables.
+2. Check whether the withdrawal amount is greater than zero.
+3. Check whether the withdrawal amount is at least ₹100.
+4. Verify whether sufficient balance is available.
+5. If all conditions are satisfied, process the withdrawal.
+6. Calculate and display the remaining balance.
+7. Display an appropriate message if the transaction cannot be completed.
+Technical Requirements:
+- Arithmetic operators.
+- Assignment operators.
+- Comparison operators.
+- Logical operators (&&, ||).
+- if-else statements.
+Sample Output:
+========== ATM TRANSACTION SYSTEM ==========
+
+Customer Name: Rahul
+Account Balance: ₹25000
+Withdrawal Amount: ₹8000
+
+========== TRANSACTION DETAILS ==========
+
+Withdrawal Validation: PASSED
+Balance Verification: PASSED
+
+Transaction Status: SUCCESS
+
+Withdrawn Amount: ₹8000
+Remaining Balance: ₹17000
+
+Thank you for banking with us!
